@@ -1,0 +1,12 @@
+public void AddMonths(`int32` months)
+
+| Type        | Name        |Summary|
+| ----------- | ----------- |-------|
+| `Int32`       | months      |The Amount of Months to be added can be negative
+
+Adds the Amount of Months to this `ExtendedDateOnly` Instance
+If the given amount of Months is a negative value the Months are Subtracted
+
+Shares the Basic functionality with
+- [AddDays]()
+- [AddYears]()
