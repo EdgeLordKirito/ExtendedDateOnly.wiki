@@ -8,5 +8,5 @@ Adds the Amount of Months to this `ExtendedDateOnly` Instance
 If the given amount of Months is a negative value the Months are Subtracted
 
 Shares the Basic functionality with
-- [AddDays]()
-- [AddYears]()
+- [AddDays](https://github.com/EdgeLordKirito/ExtendedDateOnly/wiki/AddDays)
+- [AddYears](https://github.com/EdgeLordKirito/ExtendedDateOnly/wiki/AddYears)
