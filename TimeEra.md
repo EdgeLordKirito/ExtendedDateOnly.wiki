@@ -8,3 +8,5 @@ The Enum is enumerated like this
     YearZero,
     AfterZero
 ```
+
+[File Link](https://github.com/EdgeLordKirito/ExtendedDateOnly/blob/master/ExtendedDateTime/TimeEra.cs)
