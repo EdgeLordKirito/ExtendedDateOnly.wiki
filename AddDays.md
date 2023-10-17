@@ -8,5 +8,5 @@ Adds the Amount of days to this `ExtendedDateOnly` Instance
 If the given amount of days is a negative value the Days are Subtracted
 
 Shares the Basic functionality with
-- [AddMonths]()
-- [AddYears]()
+- [AddMonths](https://github.com/EdgeLordKirito/ExtendedDateOnly/wiki/AddMonths)
+- [AddYears](https://github.com/EdgeLordKirito/ExtendedDateOnly/wiki/AddYears)
