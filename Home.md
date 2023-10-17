@@ -1,3 +1,3 @@
 Welcome to the ExtendedDateOnly wiki!
 
-The Following links will explain how to use this Libary
+Currently the only Class in this Libary is [ExtendedDateOnly](https://github.com/EdgeLordKirito/ExtendedDateOnly/wiki/ExtendedDateOnly)
