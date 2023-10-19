@@ -1,3 +1,3 @@
 # Hour
-`Type` : `Int32` 
+`Type` : `Int32`   
 `Returns` : The Hour component of this `ExtendedDateTime` Instance  
