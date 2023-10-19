@@ -1,4 +1,4 @@
 Welcome to the ExtendedDateOnly wiki!
 
-[ExtendedDateOnly](https://github.com/EdgeLordKirito/ExtendedDateOnly/wiki/ExtendedDateOnly)
+[ExtendedDateOnly](https://github.com/EdgeLordKirito/ExtendedDateOnly/wiki/ExtendedDateOnly)  
 [ExtendedDateTime]()
