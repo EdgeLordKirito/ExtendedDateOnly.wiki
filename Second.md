@@ -1,3 +1,3 @@
 # Second
-`Type` : `Int32` 
+`Type` : `Int32`   
 `Returns` : The Second component of this `ExtendedDateTime` Instance  
